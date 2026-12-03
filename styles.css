@@ -1,0 +1,138 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #1f2937;
+  background-color: #f3f4f6;
+}
+
+.page {
+  padding: 1rem;
+}
+
+.card {
+  width: 100%;
+  padding: 1rem;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  text-align: center;
+}
+
+.card__header {
+  margin-bottom: 1rem;
+}
+
+.card__avatar {
+  display: block;
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 0.75rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.card__name {
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.card__role {
+  font-size: 0.9375rem;
+  color: #4b5563;
+}
+
+.card__bio {
+  margin-bottom: 1.25rem;
+  color: #374151;
+}
+
+.card__stats {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+  padding: 1rem 0;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.card__stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.card__stat-value {
+  font-size: 1.125rem;
+}
+
+.card__stat-label {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.card__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.card__btn {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.625rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.card__btn--primary {
+  background-color: #111827;
+  color: #ffffff;
+}
+
+.card__btn--secondary {
+  background-color: #ffffff;
+  color: #111827;
+  border-color: #d1d5db;
+}
+
+@media (min-width: 768px) {
+  .card {
+    padding: 1.5rem;
+  }
+
+  .card__avatar {
+    width: 100px;
+    height: 100px;
+  }
+
+  .card__stats {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .card {
+    max-width: 32rem;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+
+  .card__actions {
+    flex-direction: row;
+    gap: 1rem;
+  }
+}
